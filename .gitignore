@@ -1,0 +1,13 @@
+tmp/
+
+/*_old
+
+.*_backup
+
+img/NeuroStartUp.*_backup
+
+img/Thumbs.db
+
+img/.DS_Store
+
+.DS_Store
